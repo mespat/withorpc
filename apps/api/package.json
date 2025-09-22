@@ -1,0 +1,17 @@
+{
+	"name": "api",
+	"version": "1.0.0",
+	"scripts": {
+		"dev": "bun run --watch src/index.ts"
+	},
+	"dependencies": {
+		"@orpc/server": "^1.8.9",
+		"elysia": "latest"
+	},
+	"devDependencies": {
+		"@workspace/typescript": "workspace:packages/typescript",
+		"@workspace/contract": "workspace:packages/contract",
+		"bun-types": "latest"
+	},
+	"module": "src/index.js"
+}

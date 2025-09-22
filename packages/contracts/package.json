@@ -1,0 +1,16 @@
+{
+	"name": "@workspace/contract",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"@orpc/contract": "^1.8.9",
+		"zod": "^4.1.5"
+	},
+	"devDependencies": {
+		"@workspace/typescript": "workspace:packages/typescript"
+	},
+	"exports": {
+		".": "./src/index.ts"
+	}
+}
