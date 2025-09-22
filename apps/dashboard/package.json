@@ -11,6 +11,9 @@
 	},
 	"dependencies": {
 		"@orpc/client": "^1.8.9",
+		"@orpc/tanstack-query": "^1.8.9",
+		"@tanstack/react-form": "^1.23.0",
+		"@tanstack/react-query": "^5.90.1",
 		"next": "15.5.3",
 		"react": "19.1.0",
 		"react-dom": "19.1.0"
