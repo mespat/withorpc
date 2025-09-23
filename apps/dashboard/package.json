@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"private": true,
 	"scripts": {
-		"dev": "next dev --turbopack",
+		"dev": "next dev --turbopack --port 3000",
 		"build": "next build --turbopack",
 		"start": "next start",
 		"lint": "biome check",
@@ -11,6 +11,7 @@
 	},
 	"dependencies": {
 		"@orpc/client": "^1.8.9",
+		"@orpc/react-query": "^1.8.9",
 		"@orpc/tanstack-query": "^1.8.9",
 		"@tanstack/react-form": "^1.23.0",
 		"@tanstack/react-query": "^5.90.1",

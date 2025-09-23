@@ -1,17 +1,11 @@
-// lib/orpc.ts
 import { createORPCClient } from "@orpc/client";
 import { RPCLink } from "@orpc/client/fetch";
-import type { RouterClient } from "@orpc/server";
+import type { ContractRouterClient } from "@orpc/contract";
 import type { contract } from "@workspace/contract";
 
 const link = new RPCLink({
-	url: () => {
-		if (typeof window === "undefined") {
-			throw new Error("RPCLink darf auf dem Server nicht verwendet werden");
-		}
-		return `${window.location.origin}/rpc`;
-	},
+	url: "http://localhost:3001/rpc",
 });
 
-export const client: RouterClient<typeof contract> =
-	globalThis.$client ?? createORPCClient(link);
+export const client: ContractRouterClient<typeof contract> =
+	createORPCClient(link);
